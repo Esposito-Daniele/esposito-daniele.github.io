@@ -311,5 +311,25 @@ h1,h2,h3{font-weight:600;line-height:1.1;margin:0}
   show();
 }
 </script>
+<!-- CONTATORE VISITE (GoatCounter): conta una visita a ogni pagina aperta (Home, Research, Teaching, CV, Contact).
+     Le statistiche si vedono su https://daniele-esposito.goatcounter.com -->
+<script>
+window.goatcounter = {no_onload: true};
+{
+  const pages = {research: "Research", teaching: "Teaching", cv: "CV", contact: "Contact"};
+  const send = () => {
+    const h = location.hash.slice(1);
+    if (window.goatcounter.count)
+      window.goatcounter.count({path: pages[h] ? "/" + h : "/", title: pages[h] || "Home"});
+  };
+  let tries = 0;
+  const wait = setInterval(() => {
+    if (window.goatcounter.count) { clearInterval(wait); send(); }
+    else if (++tries > 100) clearInterval(wait);
+  }, 100);
+  addEventListener("hashchange", send);
+}
+</script>
+<script data-goatcounter="https://daniele-esposito.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
