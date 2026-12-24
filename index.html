@@ -7,6 +7,44 @@
 <meta name="claude:search" content="Personal academic website of an economics Ph.D. student, with a short bio on the home view and separate Research, Teaching, CV and Contact views reached from the top bar. White page with a deep blue navigation bar and blue details, a portrait next to the introduction, serif type. Similar to a faculty homepage or academic personal page.">
 <meta name="description" content="Daniele Esposito, Ph.D. student in Economics at the University of Milan - Bicocca. Macroeconomics, monetary-fiscal interaction, heterogeneity in macroeconomics.">
 <link rel="canonical" href="https://daniele-esposito.com/">
+<!-- Scheda per i motori di ricerca: dice chi sei. Quando li hai, aggiungi ORCID e Google Scholar in "sameAs" -->
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "ProfilePage",
+ "mainEntity": {
+  "@type": "Person",
+  "name": "Daniele Esposito",
+  "givenName": "Daniele",
+  "familyName": "Esposito",
+  "url": "https://daniele-esposito.com/",
+  "jobTitle": "Ph.D. Student in Economics",
+  "affiliation": {
+   "@type": "CollegeOrUniversity",
+   "name": "University of Milan - Bicocca",
+   "url": "https://www.unimib.it/"
+  },
+  "alumniOf": [
+   {
+    "@type": "CollegeOrUniversity",
+    "name": "Politecnico di Milano"
+   },
+   {
+    "@type": "CollegeOrUniversity",
+    "name": "University of Bergamo"
+   }
+  ],
+  "knowsAbout": [
+   "Macroeconomics",
+   "Monetary-fiscal interaction",
+   "Heterogeneity in macroeconomics"
+  ],
+  "sameAs": [
+   "https://www.linkedin.com/in/-daniele-esposito-/"
+  ]
+ }
+}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet">
@@ -118,7 +156,21 @@ h1,h2,h3{font-weight:600;line-height:1.1;margin:0}
   <div class="wrap">
     <h2>Research</h2>
     <h3>Work in progress</h3>
-    <ul class="papers" id="papers"></ul>
+    <!-- PAPER: per aggiungerne uno copia un blocco <li>...</li>. t = titolo, st = sottotitolo, w = coautori (togli la riga se da solo).
+         ABSTRACT: scrivi il testo al posto di "Abstract coming soon." -->
+    <ul class="papers" id="papers">
+      <li><div class="t">The Independence Dividend in Emerging Market and Developing Economies</div>
+        <div class="st">Monetary Reaction, Transmission and the Exchange Rate Puzzle</div>
+        <div class="w">Joint with Jérôme Creel and Davide Romelli</div>
+        <details><summary>Abstract</summary><p>Abstract coming soon.</p></details></li>
+      <li><div class="t">Opportunities in Threats</div>
+        <div class="st">Political Pressure and the Informativeness of Monetary Policy</div>
+        <details><summary>Abstract</summary><p>Abstract coming soon.</p></details></li>
+      <li><div class="t">Monetary Policy in Times of Fiscal Stress</div>
+        <div class="st">Insights from a Monetary Union Two-Country TANK with Heterogeneous Fiscal Space</div>
+        <div class="w">Joint with Federico Di Pace, Riccardo M. Masolo and Alessandro Pollastri</div>
+        <details><summary>Abstract</summary><p>Abstract coming soon.</p></details></li>
+    </ul>
   </div>
 </section>
 
@@ -139,7 +191,28 @@ h1,h2,h3{font-weight:600;line-height:1.1;margin:0}
   <div class="wrap">
     <h2>Teaching</h2>
     <p class="lead">Teaching Assistant &amp; Tutor</p>
-    <div class="teach" id="teach"></div>
+    <!-- INSEGNAMENTO: un blocco <article> per universita'. L'email e' scritta in due pezzi (data-u e data-d) contro lo spam:
+         togli la riga <div class="m"> quando l'incarico finisce -->
+    <div class="teach" id="teach">
+      <article>
+        <div class="u">University of Milan - Bicocca</div>
+        <div class="i">Instructor: Prof. Gino Gancia</div>
+        <div class="y">a.y. 2026/2027 - Present</div>
+        <ul><li><a href="https://elearning.unimib.it/course/info.php?id=67869" target="_blank" rel="noopener">Global Macroeconomics (MSc - International Economics)</a></li></ul>
+        <div class="m">Email: <a class="mail" data-u="d.esposito31" data-d="campus.unimib.it" data-show href="#contact">d.esposito31 [at] campus.unimib.it</a></div></article>
+      <article>
+        <div class="u">Bocconi University</div>
+        <div class="i">Instructor: Prof. Marco Maffezzoli</div>
+        <div class="y">a.y. 2025/2026 - Present</div>
+        <ul><li><a href="https://didattica.unibocconi.eu/ts/tsn_anteprima.php?cod_ins=30453&amp;anno=2027&amp;ordin=IR&amp;IdPag=6625" target="_blank" rel="noopener">Macroeconomics (BSc - Economics and Social Sciences)</a></li></ul>
+        <div class="m">Email: <a class="mail" data-u="daniele.esposito2" data-d="unibocconi.it" data-show href="#contact">daniele.esposito2 [at] unibocconi.it</a></div></article>
+      <article>
+        <div class="u">Politecnico di Milano</div>
+        <div class="i">Instructor: Prof. Anna Florio</div>
+        <div class="y">a.y. 2025/2026 - Present</div>
+        <ul><li><a href="https://onlineservices.polimi.it/schedaincarico/schedaincarico/controller/scheda_pubblica/SchedaPublic.do?&amp;evn_default=evento&amp;c_classe=888166&amp;lang=IT&amp;__pj0=0&amp;__pj1=c1f632c566bb8850d5ac50190f249a5a" target="_blank" rel="noopener">Macroeconomics of Finance (MSc - Management Engineering | Finance)</a></li><li><a href="https://onlineservices.polimi.it/schedaincarico/schedaincarico/controller/scheda_pubblica/SchedaPublic.do?&amp;evn_default=evento&amp;c_classe=888162&amp;lang=IT&amp;__pj0=0&amp;__pj1=a93a0082f9d3ac49c06103127aa4df5c" target="_blank" rel="noopener">Macroeconomics (BSc - Management Engineering)</a></li></ul>
+        <div class="m">Email: <a class="mail" data-u="daniele.esposito" data-d="polimi.it" data-show href="#contact">daniele.esposito [at] polimi.it</a></div></article>
+    </div>
   </div>
 </section>
 
@@ -159,7 +232,11 @@ h1,h2,h3{font-weight:600;line-height:1.1;margin:0}
     <h2>Curriculum Vitae</h2>
     <p class="lead">Education</p>
     <div class="vitae">
-      <dl id="edu"></dl>
+      <dl id="edu">
+      <div class="row"><dt>2024 - Present</dt><dd><b>Ph.D. in Economics</b><span>University of Milan - Bicocca · Supervisor: Prof. Anna Florio</span></dd></div>
+      <div class="row"><dt>2021 - 2024</dt><dd><b>M.Sc. Management Engineering, Finance Track, cum laude</b><span>Politecnico di Milano</span></dd></div>
+      <div class="row"><dt>2018 - 2021</dt><dd><b>B.Sc. Management and Industrial Engineering</b><span>University of Bergamo</span></dd></div>
+      </dl>
     </div>
     <a class="cvbtn" href="Esposito_CV.pdf">Download full CV (PDF)</a>
   </div>
@@ -211,40 +288,6 @@ h1,h2,h3{font-weight:600;line-height:1.1;margin:0}
 
 <script>
 {
-  // ===== PAPER: per aggiungerne uno, copia una riga e cambia il testo =====
-  // t = titolo, st = sottotitolo, w = coautori ("" se da solo); facoltativo s:"Submitted" ecc. per un'etichetta
-  // a = abstract: scrivi il testo tra le virgolette (se resta "" compare "Abstract coming soon.")
-  const papers = [
-    {t:"The Independence Dividend in Emerging Market and Developing Economies", st:"Monetary Reaction, Transmission and the Exchange Rate Puzzle", w:"Joint with Jérôme Creel and Davide Romelli", a:""},
-    {t:"Opportunities in Threats", st:"Political Pressure and the Informativeness of Monetary Policy", w:"", a:""},
-    {t:"Monetary Policy in Times of Fiscal Stress", st:"Insights from a Monetary Union Two-Country TANK with Heterogeneous Fiscal Space", w:"Joint with Federico Di Pace, Riccardo M. Masolo and Alessandro Pollastri", a:""}
-  ];
-
-  // ===== INSEGNAMENTO =====
-  // c = corsi: n = nome, url = pagina del corso con il syllabus ("" se non ancora inserita)
-  // m = email di quell'universita': [parte prima della @, parte dopo la @]
-  //     (scritta in due pezzi per proteggerla dallo spam; togli la riga m:[...] quando l'incarico finisce)
-  const teach = [
-    {u:"University of Milan - Bicocca", i:"Instructor: Prof. Gino Gancia", y:"a.y. 2026/2027 - Present", m:["d.esposito31","campus.unimib.it"], c:[{n:"Global Macroeconomics (MSc - International Economics)", url:"https://elearning.unimib.it/course/info.php?id=67869"}]},
-    {u:"Bocconi University", i:"Instructor: Prof. Marco Maffezzoli", y:"a.y. 2025/2026 - Present", m:["daniele.esposito2","unibocconi.it"], c:[{n:"Macroeconomics (BSc - Economics and Social Sciences)", url:"https://didattica.unibocconi.eu/ts/tsn_anteprima.php?cod_ins=30453&anno=2027&ordin=IR&IdPag=6625"}]},
-    {u:"Politecnico di Milano", i:"Instructor: Prof. Anna Florio", y:"a.y. 2025/2026 - Present", m:["daniele.esposito","polimi.it"], c:[{n:"Macroeconomics of Finance (MSc - Management Engineering | Finance)", url:"https://onlineservices.polimi.it/schedaincarico/schedaincarico/controller/scheda_pubblica/SchedaPublic.do?&evn_default=evento&c_classe=888166&lang=IT&__pj0=0&__pj1=c1f632c566bb8850d5ac50190f249a5a"},{n:"Macroeconomics (BSc - Management Engineering)", url:"https://onlineservices.polimi.it/schedaincarico/schedaincarico/controller/scheda_pubblica/SchedaPublic.do?&evn_default=evento&c_classe=888162&lang=IT&__pj0=0&__pj1=a93a0082f9d3ac49c06103127aa4df5c"}]}
-  ];
-
-  // ===== FORMAZIONE =====
-  const edu = [
-    {d:"2024 - Present", b:"Ph.D. in Economics", s:"University of Milan - Bicocca · Supervisor: Prof. Anna Florio"},
-    {d:"2021 - 2024", b:"M.Sc. Management Engineering, Finance Track, cum laude", s:"Politecnico di Milano"},
-    {d:"2018 - 2021", b:"B.Sc. Management and Industrial Engineering", s:"University of Bergamo"}
-  ];
-
-  const $ = id => document.getElementById(id);
-  $("papers").innerHTML = papers.map(p =>
-    `<li><div class="t">${p.t}</div>${p.st ? `<div class="st">${p.st}</div>` : ""}${p.w ? `<div class="w">${p.w}</div>` : ""}${p.s ? `<div class="s">${p.s}</div>` : ""}<details><summary>Abstract</summary><p>${p.a || "Abstract coming soon."}</p></details></li>`).join("");
-  $("teach").innerHTML = teach.map(x =>
-    `<article><div class="u">${x.u}</div><div class="i">${x.i}</div><div class="y">${x.y}</div><ul>${x.c.map(c=>`<li>${c.url ? `<a href="${c.url.replace(/&/g,"&amp;")}" target="_blank" rel="noopener">${c.n}</a>` : c.n}</li>`).join("")}</ul>${x.m ? `<div class="m">Email: <a class="mail" data-u="${x.m[0]}" data-d="${x.m[1]}" data-show href="#contact">${x.m[0]} [at] ${x.m[1]}</a></div>` : ""}</article>`).join("");
-  const rows = a => a.map(x => `<div class="row"><dt>${x.d}</dt><dd><b>${x.b}</b><span>${x.s}</span></dd></div>`).join("");
-  $("edu").innerHTML = rows(edu);
-
   // ===== EMAIL: gli indirizzi sono scritti in due pezzi (data-u e data-d) e ricomposti qui,
   // cosi' i programmi che raccolgono indirizzi per lo spam faticano a leggerli =====
   document.querySelectorAll("a.mail").forEach(a => {
