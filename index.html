@@ -311,23 +311,24 @@ h1,h2,h3{font-weight:600;line-height:1.1;margin:0}
   show();
 }
 </script>
-<!-- CONTATORE VISITE (GoatCounter): conta una visita a ogni pagina aperta (Home, Research, Teaching, CV, Contact).
-     Le statistiche si vedono su https://daniele-esposito.goatcounter.com -->
+<!-- CONTATORE VISITE (GoatCounter). Statistiche su https://daniele-esposito.goatcounter.com
+     - riga "/" (Site visits): UNA per ogni persona che entra nel sito, qualunque pagina apra: e' il numero di visite
+     - righe Research / Teaching / CV / Contact: informazione in piu' su quali sezioni vengono aperte -->
 <script>
 window.goatcounter = {no_onload: true};
 {
   const pages = {research: "Research", teaching: "Teaching", cv: "CV", contact: "Contact"};
-  const send = () => {
-    const h = location.hash.slice(1);
-    if (window.goatcounter.count)
-      window.goatcounter.count({path: pages[h] ? "/" + h : "/", title: pages[h] || "Home"});
+  const gc = () => window.goatcounter;
+  const section = () => {
+    const p = pages[location.hash.slice(1)];
+    if (p && gc().count) gc().count({path: p, title: "Section opened: " + p, event: true});
   };
   let tries = 0;
   const wait = setInterval(() => {
-    if (window.goatcounter.count) { clearInterval(wait); send(); }
+    if (gc().count) { clearInterval(wait); gc().count({path: "/", title: "Site visits"}); section(); }
     else if (++tries > 100) clearInterval(wait);
   }, 100);
-  addEventListener("hashchange", send);
+  addEventListener("hashchange", section);
 }
 </script>
 <script data-goatcounter="https://daniele-esposito.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
